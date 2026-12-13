@@ -1,2 +1,3 @@
 # amn-public
-AMN public pages: legal pages and owner-approved videos
+
+Public pages for AMN Publisher (terms, privacy) and owner-approved videos only. Nothing private lives here.
